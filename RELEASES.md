@@ -117,3 +117,13 @@ Based on:
 - [typescript v0.4.0] .
 ### Releases
 - [NPM v0.4.0] https://www.npmjs.com/package/@ryan.blunden/discord-sdk/v/0.4.0 - .
+
+## 2026-12-06 04:42:21
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.4 (2.969.7) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [typescript v0.5.0] .
+### Releases
+- [NPM v0.5.0] https://www.npmjs.com/package/@ryan.blunden/discord-sdk/v/0.5.0 - .
