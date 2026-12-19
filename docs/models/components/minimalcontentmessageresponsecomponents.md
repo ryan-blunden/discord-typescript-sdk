@@ -7,7 +7,25 @@
 
 ```typescript
 const value: components.ActionRowComponentResponse = {
-  id: 158862,
+  type: 4,
+  id: 986061,
+  components: [
+    {
+      type: 19,
+      id: 364020,
+      customId: "<id>",
+      minValues: 296105,
+      maxValues: 655584,
+    },
+  ],
+};
+```
+
+### `components.CollapsibleComponentResponse`
+
+```typescript
+const value: components.CollapsibleComponentResponse = {
+  id: 321123,
 };
 ```
 
@@ -15,8 +33,27 @@ const value: components.ActionRowComponentResponse = {
 
 ```typescript
 const value: components.ContainerComponentResponse = {
-  id: 963943,
-  components: [],
+  type: 28,
+  id: 398043,
+  accentColor: 54599,
+  components: [
+    {
+      type: 8,
+      id: 388461,
+      components: [
+        {
+          type: 5,
+          id: 579931,
+          content: "<value>",
+        },
+      ],
+      accessory: {
+        type: 11,
+        id: 448986,
+        style: 1,
+      },
+    },
+  ],
   spoiler: false,
 };
 ```
@@ -25,12 +62,14 @@ const value: components.ContainerComponentResponse = {
 
 ```typescript
 const value: components.FileComponentResponse = {
-  id: 601142,
+  type: 17,
+  id: 173185,
   file: {
     id: "<value>",
-    url: "https://actual-testimonial.com/",
-    proxyUrl: "https://poor-toothpick.org/",
+    url: "https://untidy-chow.biz/",
   },
+  name: "<value>",
+  size: 961209,
   spoiler: true,
 };
 ```
@@ -39,8 +78,18 @@ const value: components.FileComponentResponse = {
 
 ```typescript
 const value: components.MediaGalleryComponentResponse = {
-  id: 467586,
-  items: [],
+  type: 12,
+  id: 388742,
+  items: [
+    {
+      media: {
+        id: "<value>",
+        url: "https://faint-maintainer.biz",
+      },
+      description: "incidentally orange homeschool wherever",
+      spoiler: true,
+    },
+  ],
 };
 ```
 
@@ -48,21 +97,25 @@ const value: components.MediaGalleryComponentResponse = {
 
 ```typescript
 const value: components.SectionComponentResponse = {
-  id: 664036,
+  type: 18,
+  id: 713017,
   components: [
     {
-      id: 822824,
+      type: 5,
+      id: 579931,
       content: "<value>",
     },
   ],
   accessory: {
-    id: 849900,
+    type: 24,
+    id: 836492,
     media: {
       id: "<value>",
-      url: "https://yellow-repeat.org",
-      proxyUrl: "https://major-gastropod.name",
+      url: "https://faint-maintainer.biz",
     },
-    spoiler: true,
+    description:
+      "rewrite obediently unabashedly shovel apud wallaby fooey smog",
+    spoiler: false,
   },
 };
 ```
@@ -71,7 +124,9 @@ const value: components.SectionComponentResponse = {
 
 ```typescript
 const value: components.SeparatorComponentResponse = {
-  id: 171711,
+  type: 5,
+  id: 766653,
+  spacing: 2,
   divider: false,
 };
 ```
@@ -80,7 +135,8 @@ const value: components.SeparatorComponentResponse = {
 
 ```typescript
 const value: components.TextDisplayComponentResponse = {
-  id: 121571,
+  type: 3,
+  id: 16908,
   content: "<value>",
 };
 ```
