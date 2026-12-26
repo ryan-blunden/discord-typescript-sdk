@@ -7,10 +7,25 @@
 
 ```typescript
 const value: components.ActionRowComponentForMessageRequest = {
+  type: 26,
   components: [
     {
+      type: 10,
       customId: "<id>",
-      options: [],
+    },
+  ],
+};
+```
+
+### `components.CollapsibleComponentForMessageRequest`
+
+```typescript
+const value: components.CollapsibleComponentForMessageRequest = {
+  type: 12,
+  items: [
+    {
+      label: "<value>",
+      components: [],
     },
   ],
 };
@@ -20,8 +35,9 @@ const value: components.ActionRowComponentForMessageRequest = {
 
 ```typescript
 const value: components.FileComponentForMessageRequest = {
+  type: 19,
   file: {
-    url: "https://enchanted-pneumonia.info",
+    url: "https://rigid-import.com/",
   },
 };
 ```
@@ -30,7 +46,14 @@ const value: components.FileComponentForMessageRequest = {
 
 ```typescript
 const value: components.MediaGalleryComponentForMessageRequest = {
-  items: [],
+  type: 10,
+  items: [
+    {
+      media: {
+        url: "https://optimal-tuba.info",
+      },
+    },
+  ],
 };
 ```
 
@@ -38,25 +61,30 @@ const value: components.MediaGalleryComponentForMessageRequest = {
 
 ```typescript
 const value: components.SectionComponentForMessageRequest = {
-  components: [
-    {
-      content: "<value>",
+  type: 19,
+  components: [],
+  accessory: {
+    type: 21,
+    media: {
+      url: "https://optimal-tuba.info",
     },
-  ],
-  accessory: {},
+  },
 };
 ```
 
 ### `components.SeparatorComponentForMessageRequest`
 
 ```typescript
-const value: components.SeparatorComponentForMessageRequest = {};
+const value: components.SeparatorComponentForMessageRequest = {
+  type: 4,
+};
 ```
 
 ### `components.TextDisplayComponentForMessageRequest`
 
 ```typescript
 const value: components.TextDisplayComponentForMessageRequest = {
+  type: 11,
   content: "<value>",
 };
 ```
