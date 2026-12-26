@@ -6,14 +6,24 @@
 import { ActionRowComponentResponse } from "@ryan.blunden/discord-sdk/models/components";
 
 let value: ActionRowComponentResponse = {
-  id: 158862,
+  type: 4,
+  id: 986061,
+  components: [
+    {
+      type: 19,
+      id: 364020,
+      customId: "<id>",
+      minValues: 296105,
+      maxValues: 655584,
+    },
+  ],
 };
 ```
 
 ## Fields
 
-| Field                     | Type                      | Required                  | Description               |
-| ------------------------- | ------------------------- | ------------------------- | ------------------------- |
-| `type`                    | *number*                  | :heavy_check_mark:        | N/A                       |
-| `id`                      | *number*                  | :heavy_check_mark:        | N/A                       |
-| `components`              | *components.Components*[] | :heavy_minus_sign:        | N/A                       |
+| Field                                                                                                  | Type                                                                                                   | Required                                                                                               | Description                                                                                            |
+| ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `type`                                                                                                 | [components.ActionRowComponentResponseType](../../models/components/actionrowcomponentresponsetype.md) | :heavy_check_mark:                                                                                     | N/A                                                                                                    |
+| `id`                                                                                                   | *number*                                                                                               | :heavy_check_mark:                                                                                     | N/A                                                                                                    |
+| `components`                                                                                           | *components.Components*[]                                                                              | :heavy_check_mark:                                                                                     | N/A                                                                                                    |
