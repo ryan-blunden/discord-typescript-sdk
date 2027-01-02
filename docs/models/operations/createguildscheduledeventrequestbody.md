@@ -8,7 +8,9 @@
 ```typescript
 const value: components.ExternalScheduledEventCreateRequest = {
   name: "<value>",
-  scheduledStartTime: new Date("2023-06-15T15:59:24.588Z"),
+  scheduledStartTime: new Date("2027-12-12T06:52:25.384Z"),
+  privacyLevel: 2,
+  entityType: 1,
   entityMetadata: {
     location: "<value>",
   },
@@ -20,7 +22,9 @@ const value: components.ExternalScheduledEventCreateRequest = {
 ```typescript
 const value: components.StageScheduledEventCreateRequest = {
   name: "<value>",
-  scheduledStartTime: new Date("2024-06-03T06:03:20.319Z"),
+  scheduledStartTime: new Date("2027-09-12T08:28:47.990Z"),
+  privacyLevel: 2,
+  entityType: 3,
 };
 ```
 
@@ -29,7 +33,9 @@ const value: components.StageScheduledEventCreateRequest = {
 ```typescript
 const value: components.VoiceScheduledEventCreateRequest = {
   name: "<value>",
-  scheduledStartTime: new Date("2025-01-03T04:02:45.501Z"),
+  scheduledStartTime: new Date("2026-12-11T03:53:58.745Z"),
+  privacyLevel: 2,
+  entityType: 0,
 };
 ```
 

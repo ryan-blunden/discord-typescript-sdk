@@ -8,7 +8,7 @@ import { ThreadMemberResponse } from "@ryan.blunden/discord-sdk/models/component
 let value: ThreadMemberResponse = {
   id: "<value>",
   userId: "<value>",
-  joinTimestamp: new Date("2023-08-28T13:19:29.266Z"),
+  joinTimestamp: new Date("2025-08-28T08:04:44.623Z"),
   flags: 717856,
 };
 ```
